@@ -1,3 +1,5 @@
+> **Archiviato.** Questo progetto ora è in [feaerfiundin/odoo-modules](https://github.com/feaerfiundin/odoo-modules) (cartella hr_attendance_auto_checkout_shift_end). Questo repository non è più aggiornato.
+
 # HR Exit Role – Odoo 18
 
 Modulo Odoo 18 per la gestione delle timbrature dimenticate nelle presenze.
